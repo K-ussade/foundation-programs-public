@@ -26,7 +26,7 @@ It contains public program language, status rules, templates, synthetic examples
 
 | Repository | Relationship |
 | --- | --- |
-| [`K-ussade`](https://github.com/K-ussade/K-ussade) | Alexandra Caussade's public GitHub profile and account navigation. |
+| [`K-ussade`](https://github.com/K-ussade/K-ussade) | K-ussade public GitHub profile and account navigation stewarded by Alexandra Caussade. |
 | [`foundation-governance`](https://github.com/K-ussade/foundation-governance) | Governance and publication authority context. |
 | [`foundation-public-roadmap`](https://github.com/K-ussade/foundation-public-roadmap) | Public status vocabulary and roadmap discipline. |
 | [`foundation-doc-templates`](https://github.com/K-ussade/foundation-doc-templates) | Reusable public-safe documentation patterns. |
